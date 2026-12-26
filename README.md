@@ -23,7 +23,7 @@
         <li>Sounds a good source of <strong>MONEY</strong> to Modern Era</li>
       </ul>
       <img src="https://img.freepik.com/premium-photo/money-raining-down-from-sky-payday-abundance-financial-prosperity_38013-127598.jpg" alt="Rain of money"></img>
-      <p>Though, the course i took is not IT, I still plan to take this path because I have always been interested in world of tech ever since I got a hold on a gadget. I wish to see my self building technologies and contributing to the development of technologies.</p>
+      <p>Though, the course i took is not IT, I still plan to go for this path because I have always been interested in world of tech ever since I got a hold on a gadget. I wish to see my self building technologies and contributing to the development of technologies.</p>
     </main>
   </body>
 </html>
