@@ -20,7 +20,7 @@
       <ul>
         <li>I like technogies</li>
         <li>Seems like good starter for my plan</li>
-        <li>Can give me starter Knowledge to world of technogies</li>
+        <li>Can give me starter Knowledge to the world of technogy</li>
         <li>Sounds a good source of <strong>MONEY</strong> to Modern Era</li>
       </ul>
       <img src="https://img.freepik.com/premium-photo/money-raining-down-from-sky-payday-abundance-financial-prosperity_38013-127598.jpg" alt="Rain of money"></img>
