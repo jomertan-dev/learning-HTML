@@ -4,7 +4,6 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <title>CatPhotoApp</title>
   </head>
   <body>
     <main>
@@ -28,4 +27,7 @@
     </main>
   </body>
 </html>
-<!--Seems like i can't use Github for much more experience of testing. I'll just show the result of my learning later, after studying-->
+
+
+
+<!--Seems like i can't use Github for much more experience of testing. I'll just show the result of my learning-->
